@@ -32,7 +32,7 @@ function SessionReport({ report }) {
           fontWeight: "600",
         }}
       >
-        Kết quả Điểm danh Cuối cùng 📋
+        Kết quả điểm danh cuối cùng 📋
       </h2>
 
       <div
@@ -102,7 +102,7 @@ function SessionReport({ report }) {
               fontSize: "1.25rem",
             }}
           >
-            Sinh viên Vắng mặt ({absentStudents.length}) 🚫
+            Sinh viên vắng mặt ({absentStudents.length}) 🚫
           </h4>
           <ul style={{ listStyleType: "none", padding: 0, margin: 0 }}>
             {absentStudents.map((student, index) => (
@@ -112,12 +112,12 @@ function SessionReport({ report }) {
                   padding: "12px 16px",
                   marginBottom: "8px",
                   borderRadius: "8px",
-                  background: index % 2 === 0 ? "#fdf8f8" : "#faeaea", // Sọc ngựa vằn màu đỏ nhạt
+                  background: index % 2 === 0 ? "#b0e6eaff" : "#b0e6eaff", // Sọc ngựa vằn màu đỏ nhạt
                   transition: "transform 0.2s ease-in-out",
                   cursor: "default",
                 }}
               >
-                <span style={{ fontWeight: "500", color: "#2c3e50" }}>
+                <span style={{ fontWeight: "500", color: "#85e1e8ff" }}>
                   {student.student_id}
                 </span>{" "}
                 - {student.full_name}

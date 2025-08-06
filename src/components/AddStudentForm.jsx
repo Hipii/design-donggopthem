@@ -80,7 +80,7 @@ function AddStudentForm({
             border: "none",
             fontWeight: "bold",
             cursor: "pointer",
-            backgroundColor: "#abe9e4ff", // Màu xanh neon cho nút
+            backgroundColor: "#abe9e4ff",
             color: "#2c3e50",
             boxShadow: "0 2px 4px rgba(0,0,0,0.2)",
             transition: "background 0.3s ease, transform 0.2s ease",

@@ -6,10 +6,11 @@ function AttendanceTable({ attendance }) {
     <section
       style={{
         width: "100%",
-        maxWidth: "800px",
+        maxWidth: "300px",
+        minWidth: "600px",
         margin: "0 auto",
         padding: "20px",
-        backgroundColor: "#bcc2c9ff", // Nền của toàn bộ bảng đã được thay đổi
+        backgroundColor: "#b0e6eaff", // Nền của toàn bộ bảng đã được thay đổi
         borderRadius: "12px",
         boxShadow: "0 4px 16px rgba(0,0,0,0.1)",
       }}
@@ -18,7 +19,7 @@ function AttendanceTable({ attendance }) {
         style={{
           textAlign: "center",
           marginBottom: "20px",
-          color: "#6e829bff",
+          color: "#1b1a1aff",
           fontSize: "1.8rem",
           fontWeight: "600",
         }}
@@ -27,13 +28,16 @@ function AttendanceTable({ attendance }) {
       </h2>
       <table
         style={{
+          overflowX: "auto",
+          borderRadius: "8px",
+          minWidth: "500px",
+          boxSizing: "border-box",
           width: "100%",
           borderCollapse: "collapse",
-          borderRadius: "8px",
           overflow: "hidden",
         }}
       >
-        <thead style={{ backgroundColor: "#6e829bff", color: "#fff" }}> {/* Nền tiêu đề bảng đã được thay đổi */}
+        <thead style={{ backgroundColor: "#28b9b9ff", color: "#fff" }}> {/* Nền tiêu đề bảng đã được thay đổi */}
           <tr>
             <th style={{ padding: "12px 15px", textAlign: "left" }}>MSSV</th>
             <th style={{ padding: "12px 15px", textAlign: "left" }}>Họ và Tên</th>
@@ -45,7 +49,7 @@ function AttendanceTable({ attendance }) {
             <tr
               key={student.student_id}
               style={{
-                backgroundColor: index % 2 === 0 ? "#eef4f8" : "#fdfdfd", // Nền các dòng đã được thay đổi
+                backgroundColor: index % 2 === 0 ? "#b0e6eaff" : "#b0e6eaff", // Nền các dòng đã được thay đổi
                 borderBottom: "1px solid #e0e0e0",
               }}
             >

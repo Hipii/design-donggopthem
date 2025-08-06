@@ -14,7 +14,8 @@ function StudentListTable({ students }) {
     <section
       style={{
         width: "100%",
-        maxWidth: "800px",
+        maxWidth: "300px",
+        minWidth: "600px",
         margin: "0 auto",
         padding: "20px",
         backgroundColor: "#fff",
@@ -26,7 +27,7 @@ function StudentListTable({ students }) {
         style={{
           textAlign: "center",
           marginBottom: "20px",
-          color: "#2c3e50",
+          color: "#1f252cff",
           fontSize: "1.8rem",
           fontWeight: "600",
         }}
@@ -41,8 +42,8 @@ function StudentListTable({ students }) {
         value={filter}
         onChange={(e) => setFilter(e.target.value)}
         style={{
-          width: "100%",
-          padding: "10px 15px",
+          width: "90%",
+          padding: "10px 15px",  
           fontSize: "16px",
           borderRadius: "8px",
           border: "1px solid #ccc",
@@ -59,7 +60,7 @@ function StudentListTable({ students }) {
           overflow: "hidden",
         }}
       >
-        <thead style={{ backgroundColor: "#3498db", color: "#fff" }}>
+        <thead style={{ backgroundColor: "#b0e6eaff", color: "#000000ff" }}>
           <tr>
             <th style={{ padding: "12px 15px", textAlign: "left" }}>MSSV</th>
             <th style={{ padding: "12px 15px", textAlign: "left" }}>Họ và Tên</th>
@@ -72,8 +73,8 @@ function StudentListTable({ students }) {
               <tr
                 key={student.student_id}
                 style={{
-                  backgroundColor: index % 2 === 0 ? "#f9f9f9" : "#fff",
-                  borderBottom: "1px solid #e0e0e0",
+                  backgroundColor: index % 2 === 0 ? "#85c7e6ff" : "#fff",
+                  borderBottom: "1px solid #f4f4f4ff",
                 }}
               >
                 <td style={{ padding: "12px 15px" }}>{student.student_id}</td>
